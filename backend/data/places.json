@@ -39,9 +39,9 @@
     "lat": 18.5886,
     "lng": 98.487,
     "images": [
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=80"
+      "/images/places/north/doi-inthanon/doi-inthanon1.jpg",
+      "/images/places/north/doi-inthanon/doi-inthanon2.jpg",
+      "/images/places/north/doi-inthanon/doi-inthanon3.jpg"
     ],
     "featured": true,
     "popular": true,
@@ -473,9 +473,9 @@
     "lat": 18.5303,
     "lng": 98.4414,
     "images": [
-      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=80"
+      "/images/places/north/ban-pa-bong-piang/ban-pa-bong-piang1.jpg",
+      "/images/places/north/ban-pa-bong-piang/ban-pa-bong-piang2.jpg",
+      "/images/places/north/ban-pa-bong-piang/ban-pa-bong-piang3.jpg"
     ],
     "featured": false,
     "popular": false,
@@ -969,9 +969,9 @@
     "lat": 20.1996,
     "lng": 99.8164,
     "images": [
-      "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=80"
+      "/images/places/north/choui-fong-tea-plantation/choui-fong-tea-plantation1.jpg",
+      "/images/places/north/choui-fong-tea-plantation/choui-fong-tea-plantation2.jpg",
+      "/images/places/north/choui-fong-tea-plantation/choui-fong-tea-plantation3.jpg"
     ],
     "featured": false,
     "popular": false,
@@ -1031,9 +1031,9 @@
     "lat": 20.1652,
     "lng": 99.6231,
     "images": [
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=80"
+      "/images/places/north/doi-mae-salong/doi-mae-salong1.jpg",
+      "/images/places/north/doi-mae-salong/doi-mae-salong2.jpg",
+      "/images/places/north/doi-mae-salong/doi-mae-salong3.jpg"
     ],
     "featured": false,
     "popular": false,
@@ -1713,9 +1713,9 @@
     "lat": 19.1912,
     "lng": 101.1963,
     "images": [
-      "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=80"
+      "/images/places/north/ban-sapan-village/ban-sapan-village1.jpg",
+      "/images/places/north/ban-sapan-village/ban-sapan-village2.jpg",
+      "/images/places/north/ban-sapan-village/ban-sapan-village3.jpg"
     ],
     "featured": true,
     "popular": false,
@@ -2085,9 +2085,9 @@
     "lat": 18.8353,
     "lng": 99.4714,
     "images": [
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=80"
+      "/images/places/north/chae-son-national-park/chae-son-national-park1.jpg",
+      "/images/places/north/chae-son-national-park/chae-son-national-park2.jpg",
+      "/images/places/north/chae-son-national-park/chae-son-national-park3.jpg"
     ],
     "featured": false,
     "popular": false,
