@@ -28,8 +28,8 @@
       "en": "The highest point in Thailand, offering cool weather year-round, cloud forest, and morning sea of mist.",
       "zh": "泰国的最高峰，全年气候凉爽，云海与原始苔藓森林环绕。"
     },
-    "rating": 4.8,
-    "reviewCount": 1420,
+    "rating": 5,
+    "reviewCount": 3,
     "price": {
       "th": "50-300 บาท",
       "en": "50-300 THB",
@@ -152,8 +152,8 @@
       "en": "Iconic red brick photo spot in the historic old city and Sunday Walking Street starting point.",
       "zh": "清迈古城红色砖墙地标拍照打卡点，周日夜市起点。"
     },
-    "rating": 4.6,
-    "reviewCount": 2150,
+    "rating": 3,
+    "reviewCount": 1,
     "price": {
       "th": "เข้าชมฟรี",
       "en": "Free Entry",
@@ -12398,5 +12398,60 @@
     "location": {
       "map_url": "https://maps.app.goo.gl/wdacVjCWSBxjVUVs8"
     }
+  },
+  {
+    "id": 201,
+    "name": {
+      "th": "สะพานมอญ สังขละบุรี",
+      "en": "Mon Bridge, Sangkhlaburi",
+      "zh": "桑卡拉武里孟族木桥"
+    },
+    "province": {
+      "th": "กาญจนบุรี",
+      "en": "Kanchanaburi",
+      "zh": "北碧"
+    },
+    "category": {
+      "th": "ชุมชนและวิถีชีวิต",
+      "en": "Community & Lifestyle",
+      "zh": "社区与生活风情"
+    },
+    "categoryId": "lifestyle",
+    "region": {
+      "th": "ภาคกลาง",
+      "en": "Central Thailand",
+      "zh": "泰国中部"
+    },
+    "regionId": "central",
+    "description": {
+      "th": "สะพานไม้ยาวที่สุดในประเทศไทย ข้ามแม่น้ำซองกาเลีย สัมผัสวัฒนธรรมมอญ",
+      "en": "Thailand's longest handmade wooden bridge crossing the Song Kalia River.",
+      "zh": "横跨松加利亚河的泰国最长手工木桥，体验淳朴孟族文化。"
+    },
+    "rating": 4.9,
+    "reviewCount": 0,
+    "price": {
+      "th": "เข้าชมฟรี",
+      "en": "Free Entry",
+      "zh": "免费入场"
+    },
+    "hours": "24 ชั่วโมง",
+    "lat": 15.1436,
+    "lng": 98.4503,
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "address": {
+      "th": "กาญจนบุรี, ประเทศไทย",
+      "en": "Kanchanaburi, Thailand",
+      "zh": "泰国北碧"
+    },
+    "contact": "+66 2 250 5500",
+    "tags": [
+      "ชุมชนและวิถีชีวิต",
+      "ภาคกลาง",
+      "กาญจนบุรี"
+    ],
+    "createdAt": "2026-08-21T19:16:38.990Z"
   }
 ]

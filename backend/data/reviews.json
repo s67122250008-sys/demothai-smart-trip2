@@ -53,5 +53,27 @@
     "comment": "ถ้ำนาคาอัศจรรย์สมคำร่ำลือ ลวดลายหินเหมือนเกล็ดพญานาคจริงๆ เดินเหนื่อยหน่อยแต่คุ้มค่ามาก",
     "createdAt": "2026-08-16T11:00:00.000Z",
     "language": "th"
+  },
+  {
+    "id": "rev-1787339844274",
+    "placeId": 1,
+    "userId": "usr-demo",
+    "userName": "Somchai Explorer",
+    "userAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80",
+    "rating": 5,
+    "comment": "สวยมากเลยครับ",
+    "language": "th",
+    "createdAt": "2026-08-21T19:17:24.274Z"
+  },
+  {
+    "id": "rev-1787339864883",
+    "placeId": 3,
+    "userId": "usr-demo",
+    "userName": "Somchai Explorer",
+    "userAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80",
+    "rating": 3,
+    "comment": "นกเยอะไปหน่อย",
+    "language": "th",
+    "createdAt": "2026-08-21T19:17:44.883Z"
   }
 ]
